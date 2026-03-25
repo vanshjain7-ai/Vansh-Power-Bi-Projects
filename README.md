@@ -1,0 +1,2 @@
+This is my final power bi capstone project,
+In this project, I worked on a virtual business dataset called Tailwind Traders, this business works on interior furniture and designs products. I created data reports, data cleaning, data processing, data transformation, feature creation, business P&L analysis. written some DAX queries. worked on power query editor. gained a lot of experience on complete creation of Power BI reports and dashboard.
